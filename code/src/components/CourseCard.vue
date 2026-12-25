@@ -2,7 +2,7 @@
 
   <v-card class="course-card pa-2 ma-2">
     <a :href="link" target="_blank" class="certificate-link">
-      <div class="d-flex justify-space-between ">
+      <div class="d-flex justify-space-between align-center h-100">
         <img :src="logoImage" class="logo-image" />
         <div class="d-flex align-center">
           <p class="title">{{ title }}</p>

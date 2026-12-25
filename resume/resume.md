@@ -1,8 +1,8 @@
 <link rel="stylesheet" type="text/css" href="resume.css">
 
-<img class="photo" src="nerdearla_fondo_blanco_enfoque.jpeg" alt="Foto de Luis Rogelio Reyes Hernández">
+<img class="photo" src="nerdearla_fondo_blanco_enfoque.jpeg" alt="Foto de Luis Rogelio Reyes Hernandez">
 
-<span class="name">Luis Rogelio Reyes Hernández</span>
+<span class="name">Luis Rogelio Reyes Hernandez</span>
 <span class="name">Desarrollador Full Stack, Líder Técnico</span>
 
 <span class="info">
@@ -28,7 +28,7 @@
 
 ## Proyectos destacados
 
-### Plataforma IoT/GPS en tiempo real, visible en Google Play
+### Plataforma IoT/GPS en tiempo real, visible en [Google Play](https://play.google.com/store/apps/details?id=com.brickhousesecurity.tracking)
 - Manejo de +11.000 dispositivos y +9.000 usuarios activos.
 - Desarrollo de una plataforma para monitorización y gestión de dispositivos IoT/GPS.
 - Desarrollo de aplicación móvil.
@@ -57,7 +57,7 @@
 - Curso de Manipulación y Análisis de Datos con Pandas y Python.
 - Curso Profesional de Redes Neuronales con TensorFlow.
 - Curso de Redes Neuronales Convolucionales con Python y Keras.
-<br></br>
+<div style="page-break-after: always; break-after: page;"></div>
 
 # Experiencia Laboral
 
