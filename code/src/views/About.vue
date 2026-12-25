@@ -53,17 +53,17 @@
       </v-col>
     </v-row>
   </v-container>
-  <v-container>
-    <v-row no-gutters class="mb-12">
+  <div>
+    <v-row no-gutters class="ml-4 mb-2">
       <h1>Courses and personal projects</h1>
     </v-row>
     <v-row no-gutters>
-      <v-col v-for="course in coursesAndProjects" :key="course.name" cols="12" xs="12" sm="6" md="4" lg="4">
+      <v-col v-for="course in coursesAndProjects" :key="course.name" cols="12" xs="12" sm="6" md="3" lg="3">
         <course-card :logo-image="course.platformLogo" :course-logo="course.courseLogo" :link="course.link"
           :title="course.name" />
       </v-col>
     </v-row>
-  </v-container>
+  </div>
 </template>
 
 <script lang="ts" setup>

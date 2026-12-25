@@ -5,7 +5,7 @@
       <div class="d-flex justify-space-between ">
         <img :src="logoImage" class="logo-image" />
         <div class="d-flex align-center">
-          <h3 class="title">{{ title }}</h3>
+          <p class="title">{{ title }}</p>
         </div>
         <img :src="courseLogo" class="course-logo" />
       </div>
@@ -33,7 +33,10 @@ defineProps<{
     transform: scale(1.05);
   }
 }
-
+.title{
+  font-size: 1rem;
+  text-align: left;
+}
 .logo-image {
   width: 30px;
   height: 30px;
@@ -55,8 +58,8 @@ a {
 
 
 .course-logo {
-  width: 80px;
-  height: 80px;
+  width: 40px;
+  height: 40px;
   margin-left: 5px;
 }
 </style>
