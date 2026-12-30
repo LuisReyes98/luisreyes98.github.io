@@ -1,7 +1,13 @@
 import platziLogo from "@/assets/logos/platzi_logo.png";
 
+// Platzi serves an image of each diploma, addressed by the course id in its link.
+function diplomaImage(link: string): string | undefined {
+  const id = link.match(/platzi\.com\/p\/luis_reyesh98\/curso\/(\d+)-/)?.[1];
+  return id && `https://platzi.com/luis_reyesh98/curso/${id}-course/diploma-og/og.jpeg`;
+}
+
 export function coursesList(): any[] {
-  return [
+  const courses = [
 
     {
       platformLogo: platziLogo,
@@ -421,4 +427,6 @@ export function coursesList(): any[] {
     },
 
   ]
+
+  return courses.map((course) => ({ ...course, previewImage: diplomaImage(course.link) }));
 }
