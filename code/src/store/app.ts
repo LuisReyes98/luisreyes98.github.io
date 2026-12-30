@@ -22,8 +22,12 @@ export const useAppStore = defineStore('app', {
         to: '/about',
       },
       {
-        title: 'Resume',
-        to: '/resume',
+        title: 'CV ES',
+        to: '/resume_es',
+      },
+      {
+        title: 'CV EN',
+        to: '/resume_en',
       },
     ],
     appBarColorByRoute: {
