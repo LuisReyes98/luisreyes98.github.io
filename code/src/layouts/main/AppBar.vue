@@ -9,6 +9,7 @@
     </v-btn>
     <v-app-bar-title
       :style="`color: ${calculateTextColor(appBarColor)}`"
+      class="main-top_bar-title"
     >
       Luis Rogelio Reyes Hernandez
     </v-app-bar-title>
@@ -52,6 +53,10 @@ const appBarColor = computed(() => {
 <style lang="scss" scoped>
 .main-top_bar {
   transition: background-color 0.2s ease-in-out;
+}
 
+.main-top_bar-title {
+  font-weight: bold;
+  font-size: 1.35em;
 }
 </style>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Rogelio Reyes Hernández - CV</title>
+<!-- Generated from resume.en.md by `make`. Do not edit resume.en.html by hand. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<style>body { line-height: 1.6; }</style>
+</head>
+<body class="vscode-body vscode-light">
+<!-- English translation of resume.md. The Spanish version is the source of truth. -->
+<link rel="stylesheet" type="text/css" href="resume.css">
+<img class="photo" src="nerdearla_fondo_blanco_enfoque.jpeg" alt="Photo of Luis Rogelio Reyes Hernandez">
+<p><span class="name">Luis Rogelio Reyes Hernandez</span>
+<span class="name">Full Stack Developer, Technical Lead</span></p>
+<span class="info">
+<p><a href="mailto:luisrogelio98@gmail.com"><img src="https://simpleicons.org/icons/gmail.svg" alt="Mail"> luisrogelio98@gmail.com</a> |
+<a href="tel:+34642404109"><img src="https://api.iconify.design/mdi/phone.svg" alt="Phone"> +34 642 404 109</a> |
+<a href="https://luisrogelioreyes.com"><img src="https://api.iconify.design/mdi/web.svg" alt="Web"> luisrogelioreyes.com</a> |
+<a href="https://www.linkedin.com/in/luis-rogelio-reyes/"><img src="https://api.iconify.design/mdi/linkedin.svg" alt="Linkedin"> luis-rogelio-reyes</a> |
+<a href="https://github.com/LuisReyes98"><img src="https://api.iconify.design/mdi/github.svg" alt="GitHub"> LuisReyes98</a></p>
+</span>
+<h2>Technical Skills</h2>
+<ul>
+<li><strong>Programming languages:</strong> Python, Dart, JavaScript / TypeScript, SQL, Go.</li>
+<li><strong>Databases:</strong> PostgreSQL, MongoDB, Firebase Firestore, Redis.</li>
+<li><strong>Messaging and orchestration:</strong> Apache Kafka, MQTT, WebSocket.</li>
+<li><strong>Tools and frameworks:</strong> Django, FastAPI, Flask, Quart, FastMCP, Flutter (iOS / Android / Web), Vue.js, React.js, React Native, GraphQL (Graphene), REST, Docker, Kubernetes, GitHub Actions (CI/CD), Loki, Scikit-learn, Pandas, NumPy, TensorFlow, PyTorch.</li>
+<li><strong>Cloud:</strong> AWS (ECS, Lambda, S3, CloudWatch), Kubernetes (2 clusters, 20 namespaces in production), Firebase (Auth, Analytics), Google Cloud Platform, App Store Connect and Google Play Console.</li>
+<li><strong>AI:</strong> OpenAI APIs, MCP / FastMCP, prompt engineering.</li>
+<li><strong>Languages:</strong> Spanish (native), English (C1).
+<br></br></li>
+</ul>
+<h2>Featured Projects</h2>
+<h3>Real-time IoT/GPS platform, available on <a href="https://play.google.com/store/apps/details?id=com.brickhousesecurity.tracking">Google Play</a></h3>
+<ul>
+<li>Management of 11,000+ devices and 9,000+ active users.</li>
+<li>Development of a platform for monitoring and managing IoT/GPS devices.</li>
+<li>Mobile app development.</li>
+<li>Performance optimization with historical data processing in a SQL database and real-time messaging with Kafka.</li>
+<li>Ongoing maintenance and evolution of the product.
+<br></br></li>
+</ul>
+<h2>Education</h2>
+<h3>Master's in Data Science with AI. <time> 2026 - Present </time></h3>
+<p><location> Big School and Universidad Isabel I </location></p>
+<h3>Computer Engineering degree. <time> 2015 - 2020 </time></h3>
+<p><location> Universidad José Antonio Páez, Venezuela </location></p>
+<ul>
+<li>Thesis: predictive model for estimating raw material costs and orders. Regression with Scikit-learn on historical weekly sales data.</li>
+</ul>
+<h3>Certification in Ontological Coaching and NLP (Neuro-Linguistic Programming).</h3>
+<p><location> IICP </location></p>
+<h3>Certificates from multiple programming courses.</h3>
+<p><location> <a href="https://platzi.com/p/luis_reyesh98/">Platzi</a> </location></p>
+<ul>
+<li>Kubernetes Course.</li>
+<li>Professional Work Environment Setup for Data Science Course.</li>
+<li>Data Manipulation and Analysis with Pandas and Python Course.</li>
+<li>Professional Course on Neural Networks with TensorFlow.</li>
+<li>Convolutional Neural Networks with Python and Keras Course.</li>
+</ul>
+<div style="page-break-after: always; break-after: page;"></div>
+<h1>Work Experience</h1>
+<h2>GoldenM <time> 2019 - Present </time></h2>
+<br>
+<h3>Full Stack Developer and Technical Lead <time> 2022 - Present </time></h3>
+<ul>
+<li>Leadership of a real-time IoT and GPS project with US clients in English, coordinating goals and deliverables. Ticket creation and task distribution using Scrum for a team of 3 developers, reviewing Pull Requests to ensure code quality and stability.</li>
+<li>Software design from concept to production for a cross-platform application.</li>
+<li>Maintenance of the platform for over 2 years, handling 11,000+ GPS devices and 9,000+ active users, with more than 5,700 monthly active users on the mobile app and a 4.5 rating on Google Play.</li>
+<li>Management of continuous integration and continuous deployment (CI/CD) through GitHub Actions.</li>
+<li>Development of 3 full-stack web platforms and 2 mobile apps from concept to production, meeting the client's KPIs.</li>
+<li>Diagnosis and resolution of production incidents. Example case: a complete login outage with two-factor authentication (TOTP 2FA) affecting 100% of users with 2FA enabled. Analyzed the data flow across its 4 stages (Flutter → Django API → Python microservice → PostgreSQL) until isolating the cause: an incorrectly processed identifier in the one-time code validation request.</li>
+<li>Optimization of the trip data processing service, which went from responding in approximately 15 minutes to under 1 minute, by segmenting the data request and adding an asynchronous processing layer, achieving an improvement of more than 90% in user-facing wait time.</li>
+<li>Development and maintenance of a monolithic Django server and multiple microservices with FastAPI, Flask and Quart for real-time GPS telemetry processing, with more than 1,000,000 messages per day, using Kafka messaging and integrating PostgreSQL/PostGIS and MongoDB, all deployed with CI/CD, Docker and Kubernetes on the AWS cloud.</li>
+<li>Development of an MCP server with FastMCP that exposes 16 tools across the system's 10 main modules, enabling the integration of LLM agents. Integration of ChatGPT and Gemini into the workflows, applying prompt engineering with LangChain and LangGraph.</li>
+<li>Development of a GPS monitoring dashboard with a map in TypeScript and Vue.js 3.</li>
+<li>Collaboration on the development of 15 microservices in Python (Django, FastAPI).</li>
+<li>Development and optimization of REST and GraphQL (Graphene) APIs between services and clients.</li>
+<li>Work on asynchronous messaging flows with Apache Kafka for integration between microservices and external systems, including data consumption from PostgreSQL, MongoDB and Redis.</li>
+<li>Development of web projects for process control in React.js and their equivalent mobile app in React Native.</li>
+<li>Use of Google Data Studio and Tableau for data analysis.</li>
+<li>Use of Google Cloud Platform (GCP) for the maintenance and deployment of web applications with a Django backend and PostgreSQL database.</li>
+</ul>
+<p><span class="bold">Tech Stack:</span> Python, Django, FastAPI, Quart, FastMCP, LangChain, LangGraph, Kafka, Go, PostgreSQL, MongoDB, Firebase Firestore, GraphQL, Flutter, Dart, Vue.js, React.js, React Native, JavaScript, TypeScript, Google Cloud Platform, iOS, Android, Web.
+<br></br></p>
+<h3>Frontend Web Developer <time> 2019 - 2022 </time></h3>
+<ul>
+<li>Development in Vue.js of a real-time tracking application for 100 golf carts across 40 geofences, with live dashboards, authentication and interactive visualizations for IoT/GPS monitoring.</li>
+<li>Development in Flutter of a mobile app to control the industrial grain loading process, with step verification and operator validations.</li>
+</ul>
+</body>
+</html>

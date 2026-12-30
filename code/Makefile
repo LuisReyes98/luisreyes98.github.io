@@ -24,3 +24,7 @@ deploy:
 	rm -rf $(ROOT)/assets
 	mv $(DIST)/* $(ROOT)/
 	cp $(ROOT)/index.html $(ROOT)/404.html
+
+
+dev:
+	pnpm dev
